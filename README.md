@@ -190,7 +190,7 @@ Affiliated to Jai Narain Vyas University<br>
   <a href="mailto:adiiichoudhariii@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="aditya-choudhary8855">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/adityacodes8855/">
