@@ -7,18 +7,11 @@
 <h2 align="center">🎨 UI/UX Designer • Visual Designer • MCA Student</h2>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0f172a&style=flat" alt="Profile views" />
-</p>
-
-<p align="center">
-  <a href="YOUR_PORTFOLIO_URL">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Here-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="mailto:adiiichoudhariii@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="tel:+916377661322">
+    <img src="https://img.shields.io/badge/Phone-%2B91%206377661322-333333?style=for-the-badge&logo=phone&logoColor=white" alt="Phone" />
   </a>
 </p>
 
@@ -87,16 +80,16 @@ Designed with Figma, Adobe XD, HTML, CSS & Bootstrap.
 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,python,figma,ps,git,github" alt="HTML CSS Bootstrap JavaScript Python Figma Photoshop Git GitHub" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,python,figma,xd,ps,git,github&perline=10" alt="HTML CSS Bootstrap JavaScript Python Figma Adobe XD Photoshop Git GitHub" />
 </p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/adobexd/FF61F6" height="42" alt="Adobe XD" />
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" height="42" alt="Canva" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
+  <img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop" />
+  <img src="https://img.shields.io/badge/Adobe%20XD-FF61F6?style=for-the-badge&logo=adobexd&logoColor=white" alt="Adobe XD" />
 </p>
 
-Design
+🎨 Design
 
 Figma
 
@@ -112,7 +105,7 @@ Visual Design
 
 UI/UX Principles
 
-Programming & Web
+💻 Programming & Web
 
 Python
 
@@ -124,7 +117,7 @@ CSS
 
 Bootstrap
 
-Design Process
+🧠 Design Process
 
 User Research
 
@@ -138,35 +131,41 @@ Accessibility-focused Design
 
 📊 GitHub Activity
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&theme=github_dark" alt="GitHub Stats" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&theme=github-dark" alt="GitHub Streak" />
-  <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=github_dark" alt="Top Languages" />
-</p>
+GitHub username needed for live stats.
+
+Once you add your GitHub username, these cards can be enabled:
+
+GitHub Stats
+
+GitHub Streak
+
+Top Languages
+
+GitHub Trophies
+
+Contribution Snake
+
+I have intentionally not used fake usernames, so your profile will not show somebody else’s activity.
 
 🏆 GitHub Achievements
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=6" alt="GitHub Trophies" />
-</p>
-
-🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  <img src="https://img.shields.io/badge/Repositories-Building-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Open%20Source-Learning-181717?style=for-the-badge&logo=github&logoColor=white" alt="Open Source" />
 </p>
 
 🎓 Education
 
-Master of Computer Applications (MCA)
-Jai Narain Vyas University (JNVU), Jodhpur
+Master of Computer Applications (MCA)<br>
+Jai Narain Vyas University (JNVU), Jodhpur<br>
 2025 – Present
 
-Bachelor of Computer Application (BCA)
-Lachoo Memorial College of Science & Technology, Jodhpur
-Affiliated to Jai Narain Vyas University
+<br>
+
+Bachelor of Computer Application (BCA)<br>
+Lachoo Memorial College of Science & Technology, Jodhpur<br>
+Affiliated to Jai Narain Vyas University<br>
 2022 – 2025
 
 📌 A Little More About Me
@@ -188,21 +187,19 @@ Affiliated to Jai Narain Vyas University
 🤝 Let's Connect
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
   <a href="mailto:adiiichoudhariii@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" alt="Email" />
+    <img src="https://img.shields.io/badge/Gmail-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  &nbsp;&nbsp;&nbsp;
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="YOUR_GITHUB_URL">
-    <img src="https://cdn.simpleicons.org/github/ffffff" width="32" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 <p align="center">
-  📧 <b>adiiichoudhariii@gmail.com</b>
+  📧 <b>adityachoudhary27796@gmail.com</b>
   &nbsp;&nbsp; | &nbsp;&nbsp;
   📞 <b>+91 6377661322</b>
 </p>
